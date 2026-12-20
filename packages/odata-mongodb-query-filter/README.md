@@ -60,7 +60,7 @@ The OData `$filter` expression is parsed into an AST and then translated into a 
 ## Usage examples.
 
 ```typescript
-import { parseODataFilter } from "@luolapeikko/odata-mongodb-query-filter";
+import {parseODataFilter} from '@luolapeikko/odata-mongodb-query-filter';
 const data = await MyModel.find(parseODataFilter("name eq 'John'"));
 ```
 
@@ -70,7 +70,9 @@ const handleRequest = (req, res, next) => {
 	const queryFilter = req.query.$filter;
 	if (typeof queryFilter === "string") {
 		const data: MyModelDocument[] = [];
-		for await (const item of MyModel.find(parseODataFilter(queryFilter)).cursor()) {
+		for await (const item of MyModel.find(
+			parseODataFilter(queryFilter),
+		).cursor()) {
 			data.push(item);
 		}
 		res.json(data);

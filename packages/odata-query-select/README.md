@@ -32,12 +32,12 @@ console.log(personList.map(selectPicker));
 ```
 
 ```typescript
-import {applyODataSelect} from '@luolapeikko/odata-query-select';
+import { applyODataSelect } from "@luolapeikko/odata-query-select";
 
 const handleRequest = (req, res, next) => {
 	const dataObject = await getSomeData();
 	const querySelect = req.query.$select;
-	if (typeof querySelect === 'string') {
+	if (typeof querySelect === "string") {
 		const selectedData = applyODataSelect(querySelect, dataObject);
 		res.json(selectedData);
 	}

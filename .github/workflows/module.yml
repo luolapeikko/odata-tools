@@ -8,10 +8,10 @@ on:
 
 env:
   # Setting an environment variable with the value of a configuration variable
-  PUBLISH_BRANCH: "refs/heads/main"
-  PACKAGE_NAME: "unknown"
-  PACKAGE_VERSION: "unknown"
-  NPM_VERSION: "unknown"
+  PUBLISH_BRANCH: 'refs/heads/main'
+  PACKAGE_NAME: 'unknown'
+  PACKAGE_VERSION: 'unknown'
+  NPM_VERSION: 'unknown'
 
 jobs:
   build:

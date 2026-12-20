@@ -3,17 +3,17 @@ on:
   push:
     branches: [main]
     paths:
-      - "packages/odata-mongodb-query-select/**"
-      - ".github/workflows/odata-mongodb-query-select.yml"
-      - ".github/workflows/module.yml"
-      - "package.json"
+      - 'packages/odata-mongodb-query-select/**'
+      - '.github/workflows/odata-mongodb-query-select.yml'
+      - '.github/workflows/module.yml'
+      - 'package.json'
   pull_request:
     branches: [main]
     paths:
-      - "packages/odata-mongodb-query-select/**"
-      - ".github/workflows/odata-mongodb-query-select.yml"
-      - ".github/workflows/module.yml"
-      - "package.json"
+      - 'packages/odata-mongodb-query-select/**'
+      - '.github/workflows/odata-mongodb-query-select.yml'
+      - '.github/workflows/module.yml'
+      - 'package.json'
 
 permissions:
   id-token: write # Required for OIDC

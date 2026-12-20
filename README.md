@@ -8,4 +8,3 @@
 - [@luolapeikko/odata-mongodb-query-select](./packages/odata-mongodb-query-select/README.md)
 
 ## Full [Documentation](https://luolapeikko.github.io/odata-tools/)
-

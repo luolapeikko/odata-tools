@@ -1,7 +1,7 @@
+import type {FilterAstNode} from './tokenTypes';
 import {evaluate} from './evaluate';
 import {Parser} from './Parser';
 import {tokenize} from './tokenize';
-import type {FilterAstNode} from './tokenTypes';
 
 export * from './tokenTypes';
 

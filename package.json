@@ -7,21 +7,24 @@
     "build": "pnpm -r build",
     "pretest": "pnpm -r run build && pnpm -r run validate",
     "test": "vitest run --typecheck --coverage",
-    "lint": "biome check",
+    "lint": "oxlint",
+    "format": "oxfmt --write",
     "validate": "pnpm -r validate",
     "docs": "typedoc --options typedoc.json --tsconfig tsconfig.workspace.json"
   },
   "devDependencies": {
-    "@biomejs/biome": "^2.6.11",
     "@vitest/coverage-v8": "^5.1.2",
-    "c8": "^12.0.0",
-    "tsdown": "^0.23.10",
-    "typedoc": "^0.28.20",
-    "typedoc-plugin-dt-links": "^2.0.84",
+    "lefthook": "^2.3.3",
+    "oxfmt": "^0.83.0",
+    "oxlint": "^1.98.0",
+    "oxlint-tsgolint": "^7.1.2000",
+    "tsdown": "^0.23.11",
+    "typedoc": "npm:typedoc-ts7",
+    "typedoc-plugin-dt-links": "^2.0.85",
     "typedoc-plugin-mdn-links": "^5.1.1",
-    "typescript": "^6.0.3",
-    "vite": "^8.4.2",
+    "typescript": "^7.1.2",
+    "vite": "^8.4.4",
     "vitest": "^5.1.2"
   },
-  "packageManager": "pnpm@12.4.2+sha512.08adc6613180275c7c9edada39dcf08c9c61ad4e7eaf330a4f3461f102b0f907423454d117f98e72d47fef0616070644d7bffc973a6a57f5090a6d7c368b07c9"
+  "packageManager": "pnpm@12.30.1+sha512.d097715d3b7b03933428fe0674dbcebd8feba73d08a05d9e0280138846b4aefecf56d8bf809fca0cd7e7362f28e16cb5fdd5fcd9effd5b44269da9895d4ac7a9"
 }

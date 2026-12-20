@@ -14,9 +14,9 @@ Automatic ISO DateTime string / Date handling, and uses `toString()` for custom 
 
 ```typescript
 interface Person {
-  name: string;
+	name: string;
 }
-const personList = [{ name: "John" }, { name: "Mary" }];
+const personList = [{name: 'John'}, {name: 'Mary'}];
 const personFilter = createODataFilter<Person>("name eq 'John'");
 console.log(personList.filter(personFilter)); // [{name: 'John'}]
 ```

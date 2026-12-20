@@ -3,17 +3,17 @@ on:
   push:
     branches: [main]
     paths:
-      - "packages/odata-query-filter/**"
-      - ".github/workflows/odata-query-filter.yml"
-      - ".github/workflows/module.yml"
-      - "package.json"
+      - 'packages/odata-query-filter/**'
+      - '.github/workflows/odata-query-filter.yml'
+      - '.github/workflows/module.yml'
+      - 'package.json'
   pull_request:
     branches: [main]
     paths:
-      - "packages/odata-query-filter/**"
-      - ".github/workflows/odata-query-filter.yml"
-      - ".github/workflows/module.yml"
-      - "package.json"
+      - 'packages/odata-query-filter/**'
+      - '.github/workflows/odata-query-filter.yml'
+      - '.github/workflows/module.yml'
+      - 'package.json'
 
 permissions:
   id-token: write # Required for OIDC
